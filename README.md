@@ -10,6 +10,8 @@ npm install
 npm run dev   # http://localhost:5173
 ```
 
+> **Note:** this project is already "Artic-enabled" — `vite.config.ts` loads the `artic()` instrumentation plugin and `package.json` links `@artic/bridge` from a sibling [Artic](https://github.com/JoelBerus/Artic) checkout (`file:../Artic/packages/bridge`). Clone both repos side by side, or remove those two lines to run it standalone. This is exactly what Artic's *setup* step applies to any Vite project you open.
+
 ## Why this project shape
 
 It deliberately exercises the cases a visual editor must handle:
